@@ -13,7 +13,7 @@ app.add_middleware(
     allow_headers=["*"]
 )
 
-client = MongoClient("mongodb://ISIS2304B04202610:FoEbtEYU7Y4p@157.253.236.88:8087")
+client = MongoClient(os.environ["MONGO_URI"])
 db = client["ISIS2304B04202610"]
 
 
